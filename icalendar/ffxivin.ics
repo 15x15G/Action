@@ -306,6 +306,20 @@ DTEND;TZID=Asia/Tokyo:20250206T235900
 URL:https://jp.finalfantasyxiv.com/lodestone/special/freelogincampaign/
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261201T040906Z
+SUMMARY:J-cdk60%off
+DESCRIPTION:コンプリートパック（包含2.0~7.0）：6380日元→2552日元，也就是266rmb→107rmb，还送张月卡。\n豪
+ 华版（コレクターズエディション，包含2.0~7.0的所有商城特典）：14960日元→5984日元\n单独7.0的cdk：4520日元→1848日
+ 元\n单独7.0的cdk+7.0的典藏包：6600日元→2640日元\n\n7.0cdk的最低折扣。
+TZID:Asia/Tokyo
+SEQUENCE:0
+UID:16e1e6f2-2729-4d20-a235-a8bffeb8f450
+CREATED:20261201T040906Z
+DTSTART;TZID=Asia/Tokyo:20261116T170000
+DTEND;TZID=Asia/Tokyo:20261130T235900
+URL:https://www.finalfantasyxiv.com/sale/
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20210918T075743Z
 SUMMARY:J-「第67回FFXIV PLL」
 DESCRIPTION:6.0抢先登陆前最后一点新情报\n会提到生产采集、PVP、以及其他
@@ -687,6 +701,21 @@ DTEND;VALUE=DATE:20261102
 URL:https://fanfest.finalfantasyxiv.com/
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261201T033415Z
+SUMMARY:J-「第94回 FFXIV PLL」
+DESCRIPTION:直播内容：\n「白銀のワンダラー」キャラクターメイキング 最新情報\nその他お知らせ\n\n直播间：\nYoutube-\
+ nhttps://www.youtube.com/live/c00DlNKBQmU\nNiconico-\nhttps://live.nicov
+ ideo.jp/watch/lv351836152\nTwitch-\nhttps://www.twitch.tv/finalfantasyxi
+ v
+TZID:Asia/Tokyo
+SEQUENCE:0
+UID:372be9ec-09a0-4131-837d-b9531098c0a4
+CREATED:20261201T033415Z
+DTSTART;TZID=Asia/Tokyo:20261204T200000
+DTEND;TZID=Asia/Tokyo:20261204T210000
+URL:https://www.youtube.com/live/c00DlNKBQmU
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20231009T131250Z
 SUMMARY:J-伦敦FanFes
 DESCRIPTION:Day-1节目表（北京时间）：\n17:00 – 18:30 主题演讲\n18:30 – 19:00 开幕式\n19:30
@@ -997,6 +1026,21 @@ SUMMARY:J-金碟庆典「勝ち取れ、ゴールデンな取材権！」
 UID:4E8EB5B2-290E-42FD-8CA7-ACA93244B271
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261201T035304Z
+SUMMARY:J-「黄金の冒険録:白銀への道」期間限定販売（跳过6.1~7.4主线内容的直升主线包）
+DESCRIPTION:限时售卖的跳过6.1~7.4版本的主线任务包。（1100日元，约46元人民币）\n已完成6.0主线（做完「晓月之终途」的主
+ 线任务后），并且拥有90级以上的战斗职业时可使用。\n具体详情请参照活动页面。\n\n活动页面：\nhttps://jp.finalfantas
+ yxiv.com/evercoldcampaign/\n\n购买页面：\nhttps://store.finalfantasyxiv.com/f
+ fxivstore/ja-jp/product/1197
+TZID:Asia/Tokyo
+SEQUENCE:0
+UID:4c440085-6b59-4191-8de0-a5cf015ad19d
+CREATED:20261201T035304Z
+DTSTART;TZID=Asia/Tokyo:20261116T170000
+DTEND;TZID=Asia/Tokyo:20270219T000000
+URL:https://store.finalfantasyxiv.com/ffxivstore/ja-jp/product/1197
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20260406T132701Z
 SUMMARY:J-「第92回 FFXIV PLL」
 DESCRIPTION:放送内容：\n版本7.5实装内容特集Part2\n\nYoutube-https://www.youtube.com/li
@@ -1182,6 +1226,25 @@ DTSTART;TZID=Asia/Tokyo:20240827T160000
 DTEND;TZID=Asia/Tokyo:20240911T235900
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261201T043011Z
+SUMMARY:J-FF16联动（复刻，无新奖励）
+DESCRIPTION:（需要打完50级主线究极神兵（就是会给幻想药的那个任务））\n\n活动奖励：\n美狄亚套（共四件）-「メティアン・ベスト」
+ 、「メティアン・ガントレット」、「メティアン・ショース」、「メティアン・ソルレット」\n坐骑-「トルガルの魔笛」\n宠物-「トルガル・パピー」\
+ n幻卡-「カード:クライヴ・ロズフィールド」（20w金碟币）\n管弦乐琴乐谱（共十张）-《Tonitrua ex Machina》、《Idyll
+ s of the Empire》、《Forevermore - The Grand Duchy of Rosaria》、《Before the 
+ Storm - Caer Norvent》、《The State of the Realm》、《Who I Really Am》、《Away（R
+ efrain）》、《To Sail Forbidden Seas》、《Find the Flame》、《Land of Eikons》（一张2w
+ 金碟币，总计又是20w金碟币）\n\n活动页面：\nhttps://jp.finalfantasyxiv.com/lodestone/speci
+ al/ffxvi/e86ytg2ko3
+TZID:Asia/Tokyo
+SEQUENCE:0
+UID:62731cc8-f608-401e-a79a-c906f9fc94da
+CREATED:20261201T043011Z
+DTSTART;TZID=Asia/Tokyo:20261118T170000
+DTEND;TZID=Asia/Tokyo:20261209T235900
+URL:https://jp.finalfantasyxiv.com/lodestone/special/ffxvi/e86ytg2ko3
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20230729T171919Z
 SUMMARY:J-发型设计比赛2023征集时间
 DESCRIPTION:应援网页：\nhttps://support.jp.square-enix.com/ceform.php?id=5381&
@@ -1359,6 +1422,21 @@ UID:6c243a56-87ea-4be0-9949-d1ae490320a5
 CREATED:20250902T141518Z
 DTSTART;VALUE=DATE:20250902
 DTEND;VALUE=DATE:20250903
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T035021Z
+SUMMARY:J-FFXIV史上最長！最大30日間「無料ログインキャンペーン」（持续游玩的玩家记得领莫古邮箱的羊毛）
+DESCRIPTION:连续【150天】以上未契约的玩家（即在【2026年8月17日】后没有续过月卡）在这段时间内登录游戏端就可以获得最多30天（
+ 可以一直玩到登录那天29天后的23:59）的免费游戏时长。\n*时间是从输完密码点击更新游戏那一刻开始算的。\n\n不符合本次活动资格的玩家通过
+ 莫古邮件能够领取到礼物盒x10+金色陆行鸟羽毛x5。（领取截止时间到8.0版本更新维护开始前）\n\n活动页面：\nhttps://jp.fin
+ alfantasyxiv.com/lodestone/special/freelogincampaign/
+TZID:Asia/Tokyo
+SEQUENCE:0
+UID:6c31cbd1-3167-4aa7-9fee-b1b2a2d9a5ae
+CREATED:20261201T035021Z
+DTSTART;TZID=Asia/Tokyo:20261116T170000
+DTEND;TZID=Asia/Tokyo:20270114T235900
+URL:https://jp.finalfantasyxiv.com/lodestone/special/freelogincampaign/
 END:VEVENT
 BEGIN:VEVENT
 CREATED:20241025T130655Z
@@ -3093,6 +3171,21 @@ UID:b2bc9fb0-5bb5-4c50-aab5-cac78caee84d
 CREATED:20250613T113214Z
 DTSTART;TZID=Asia/Tokyo:20250527T090000
 DTEND;TZID=Asia/Tokyo:20250527T190000
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T042423Z
+SUMMARY:J-「モグモグ★コレクション ～天文に至る路 Part2～」（ウォロン・ホルン）呜噜怪角笛）
+DESCRIPTION:【请注意呜噜怪角笛的获取方式同时需要呜噜怪角笛的交换票据（需要在活动期间内完成莫古莫古挑战才能获得）】\n\n\n活动页面
+ ：\nhttps://jp.finalfantasyxiv.com/lodestone/special/mogmog-collection/20
+ 2612/v261tbo7cq
+TZID:Asia/Tokyo
+SEQUENCE:0
+UID:b2df22c1-dccf-4b86-9b3d-056f0ee1b4be
+CREATED:20261201T042423Z
+DTSTART;TZID=Asia/Tokyo:20261201T170000
+DTEND;TZID=Asia/Tokyo:20270112T165900
+URL:https://jp.finalfantasyxiv.com/lodestone/special/mogmog-collection/20
+ 2612/v261tbo7cq
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261027T141332Z
