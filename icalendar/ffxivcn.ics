@@ -322,6 +322,20 @@ DTSTART;VALUE=DATE:20210501
 DTEND;VALUE=DATE:20210504
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261201T043519Z
+SUMMARY:C-【在维护结束后注意备份自己的角色设置数据】全区全服更新维护（开放大区自由匹配功能）
+DESCRIPTION:※受本次维护影响，已经上传到服务器上的角色设置数据备份和客户端通用设置数据备份将会被清除，用户本地的数据不受影响，建议提前
+ 在本地做好保存，待维护结束后重新上传。\n\n公告页面：\nhttps://ff.web.sdo.com/web8/index.html#/ne
+ wstab/newscont/396041
+TZID:Asia/Shanghai
+SEQUENCE:0
+UID:1475689a-2709-4c9d-bd2d-489a24c49e2b
+CREATED:20261201T043519Z
+DTSTART;TZID=Asia/Shanghai:20261201T130000
+DTEND;TZID=Asia/Shanghai:20261203T130000
+URL:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/396041
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20210421T054238Z
 SUMMARY:5.4「另一个未来 」更新维护
 DESCRIPTION:维护时间：09:00-16:00
@@ -718,6 +732,21 @@ UID:25e92639-3166-4c12-944c-e8e33dc13b31
 CREATED:20260807T085514Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T042321Z
+SUMMARY:C-莫古莫古★大收集 ~天文的行路 第2阶段~（呜噜怪角笛）
+DESCRIPTION:【请注意呜噜怪角笛的获取方式同时需要呜噜怪角笛的交换票据（需要在活动期间内完成莫古莫古挑战才能获得）】\n\n活动页面：\
+ nhttps://actff1.web.sdo.com/project/20261118mogmog/59xh7egc29ya/index.ht
+ ml
+TZID:Asia/Shanghai
+SEQUENCE:0
+UID:262bc017-dd63-4bb5-ab5c-e72240d8b480
+CREATED:20261201T042321Z
+DTSTART;TZID=Asia/Shanghai:20261201T160000
+DTEND;TZID=Asia/Shanghai:20270112T155900
+URL:https://actff1.web.sdo.com/project/20261118mogmog/59xh7egc29ya/index.
+ html
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20250613T112442Z
@@ -1757,6 +1786,19 @@ DTEND;VALUE=DATE:20241023
 URL:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/366229
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261201T033144Z
+SUMMARY:C-「第94回 FFXIV PLL」转播
+DESCRIPTION:直播内容：\n「银海之天舟」角色创建相关的最新情報\n其他通知\n\nB站官方直播间：\nhttps://live.bil
+ ibili.com/5225
+TZID:Asia/Tokyo
+SEQUENCE:0
+UID:6d8fb0b3-540c-4a1e-bfe7-8e5b631a71db
+CREATED:20261201T033144Z
+DTSTART;TZID=Asia/Tokyo:20261204T200000
+DTEND;TZID=Asia/Tokyo:20261204T210000
+URL:https://live.bilibili.com/5225
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20250613T112808Z
 SUMMARY:C-超域传送功能实装
 DESCRIPTION:暂定2025/06/26超域传送先行体验开启。\n预定7月上旬超域传送全面开放。
@@ -2055,6 +2097,20 @@ DTSTART;TZID=Asia/Shanghai:20261015T160000
 DTEND;TZID=Asia/Shanghai:20261102T225900
 URL:https://actff1.web.sdo.com/project/20261005All_Saints_Wake/hjwff6jkct
  i4/index.html
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T040030Z
+SUMMARY:C-8.0版本抢先体验典藏包 限时超5折优惠
+DESCRIPTION:典藏包期间限定五折折扣。（原价258元→期间限定128元）\n同时可获得抢先体验（即2027年2月19日就可以游玩，正式开
+ 服时间为2月23日）\n\n活动页面：\nhttps://actff1.web.sdo.com/20261030_ActivationCode/
+ index.html#/index
+TZID:Asia/Shanghai
+SEQUENCE:0
+UID:85838676-e666-453f-b03b-87c37869a3c8
+CREATED:20261201T040030Z
+DTSTART;TZID=Asia/Shanghai:20261116T160000
+DTEND;TZID=Asia/Shanghai:20261231T235900
+URL:https://actff1.web.sdo.com/20261030_ActivationCode/index.html#/index
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20210603T140321Z
@@ -2479,6 +2535,23 @@ CREATED:20241222T155213Z
 DTSTART;TZID=Asia/Shanghai:20241223T140000
 DTEND;TZID=Asia/Shanghai:20250106T140000
 URL:https://actff1.web.sdo.com/project/20241223Starlight/
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T042714Z
+SUMMARY:C-FF16联动（复刻，无新奖励）
+DESCRIPTION:（需要打完50级主线究极神兵（就是会给幻想药的那个任务））\n\n活动奖励：\n美堤亚套（共四件）-「美堤亚上衣」、「美堤
+ 亚手铠」、「美堤亚长裤」、「美堤亚甲靴」\n坐骑-「托加尔魔笛」\n宠物-「小托加尔」\n幻卡-「幻卡：克莱夫·罗斯菲尔德」（20w金碟币）\n
+ 管弦乐琴乐谱（共十张）-《解围之雷》、《皇国田园》、《永远-罗扎利亚公国》、《风暴之前-诺旺堡》、《世界局势》、《真正的自我》、《向远方（副歌）
+ 》、《禁海危航》、《寻火》、《召唤兽之地》（一张2w金碟币，总计又是20w金碟币）\n\n活动页面：\nhttps://actff1.web.s
+ do.com/project/20261029ffxvi/uvjx9y9g2k2p/index.html
+TZID:Asia/Shanghai
+SEQUENCE:0
+UID:9ce87191-729a-4b35-aab6-cc7e6a3c5a01
+CREATED:20261201T042714Z
+DTSTART;TZID=Asia/Shanghai:20261118T160000
+DTEND;TZID=Asia/Shanghai:20261209T225900
+URL:https://actff1.web.sdo.com/project/20261029ffxvi/uvjx9y9g2k2p/index.h
+ tml
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20210809T043406Z
@@ -3893,16 +3966,17 @@ URL;VALUE=URI:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/39
  4486
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20260807T080343Z
+DTSTAMP:20261201T043149Z
 SUMMARY:C-月卡启航计划（月卡优惠）
-DESCRIPTION:需注意优惠时间和月卡礼赠（能获得肖像教材的活动）时间不一样，月卡优惠的持续时间更长。\n\n月卡优惠活动页面：\nhttp
- s://actff1.web.sdo.com/20260704_CardBill/index.html#/index
+DESCRIPTION:需注意优惠时间和月卡礼赠（能获得肖像教材的活动）时间不一样，月卡优惠的持续时间更长。\n\n*活动时间延长了，从2.1延长
+ 到3.1。\n\n月卡优惠活动页面：\nhttps://actff1.web.sdo.com/20260704_CardBill/index.h
+ tml#/index
 TZID:Asia/Shanghai
 SEQUENCE:0
 UID:d7bf61ca-4007-4754-bc36-15bf38aebe8b
-CREATED:20260807T080343Z
+CREATED:20261201T043149Z
 DTSTART;TZID=Asia/Shanghai:20260725T180000
-DTEND;TZID=Asia/Shanghai:20270201T140000
+DTEND;TZID=Asia/Shanghai:20270301T140000
 URL:https://actff1.web.sdo.com/20260704_CardBill/index.html#/index
 END:VEVENT
 BEGIN:VEVENT
@@ -4029,6 +4103,21 @@ CREATED:20250217T101743Z
 DTSTART;TZID=Asia/Shanghai:20250218T120000
 DTEND;TZID=Asia/Shanghai:20250218T170000
 URL:https://ff.web.sdo.com/web8/index.html#/newstab/newscont/371173
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261201T034115Z
+SUMMARY:C-《金曦冒险录·银冬将至》限时销售（跳过6.1~7.4主线内容的直升主线包）
+DESCRIPTION:限时售卖的跳过6.1~7.4版本的主线任务包。（19元人民币）\n已完成6.0主线（做完「晓月之终途」的主线任务后），并且
+ 拥有90级以上的战斗职业时可使用。\n具体详情请参照活动页面。\n\n活动页面：\nhttps://actff1.web.sdo.com/pro
+ ject/20261110evercoldcampaign/o3valaygjemh/index.html\n\n购买页面：\nhttps://
+ qu.sdo.com/product-detail/2118606257592193024
+TZID:Asia/Shanghai
+SEQUENCE:0
+UID:e526bc65-118e-4ea3-9507-d04048ca7181
+CREATED:20261201T034115Z
+DTSTART;TZID=Asia/Shanghai:20261116T160000
+DTEND;TZID=Asia/Shanghai:20270219T000000
+URL:https://qu.sdo.com/product-detail/2118606257592193024
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20260820T132139Z
