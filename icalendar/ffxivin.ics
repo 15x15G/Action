@@ -804,6 +804,22 @@ UID:3EC36609-E594-4FDA-AEA9-9BE257D2E29F
 URL;VALUE=URI:
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261223T060040Z
+SUMMARY:J-星芒祭「いま蘇る、聖人のソリ」
+DESCRIPTION:活动奖励：\n坐骑-「スターライトスレイ・ベル」（星芒雪橇铃铛）\n庭具-「スターライト・スレッド」（星芒雪车）（不可染色
+ ）\n家具-桌上-「星芒祭のポスター2025」（星芒节桌面海报2025-2）\n家具-壁挂-「星芒祭のポスター2025」（星芒节海报2025-2
+ ）\n家具-壁挂-「星芒祭のポスター2022」（星芒节海报2023）\n\n活动页面：\nhttps://jp.finalfantasyxiv.
+ com/lodestone/special/2026/Starlight_Celebration/bifk4jh2td
+TZID:Asia/Tokyo
+SEQUENCE:0
+UID:3dc80217-0868-423d-b336-86cab2f183ea
+CREATED:20261223T060040Z
+DTSTART;TZID=Asia/Tokyo:20261217T170000
+DTEND;TZID=Asia/Tokyo:20261231T235900
+URL:https://jp.finalfantasyxiv.com/lodestone/special/2026/Starlight_Celeb
+ ration/bifk4jh2td
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20210913T015800Z
 SUMMARY:SquareEnix Presents TGS2021
 DESCRIPTION:SE参展东京电玩展\n画饼播片时间

@@ -1557,6 +1557,21 @@ DTSTART;TZID=Asia/Shanghai:20230904T130000
 DTEND;TZID=Asia/Shanghai:20230904T150000
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261223T060045Z
+SUMMARY:C-星芒节「圣人的雪橇，今朝重现」
+DESCRIPTION:活动奖励：\n坐骑-「星芒雪橇铃铛」\n庭具-「星芒雪车」（不可染色）\n家具-桌上-「星芒节桌面海报2025-2」\n家
+ 具-壁挂-「星芒节海报2025-2」\n家具-壁挂-「星芒节海报2023」\n\n活动页面：\nhttps://actff1.web.sdo.c
+ om/project/20261208Starlight_Celebration/dwzvq176l1ta/index.html
+TZID:Asia/Shanghai
+SEQUENCE:0
+UID:619e91a7-8f61-4795-b135-76c2e6223e9c
+CREATED:20261223T060045Z
+DTSTART;TZID=Asia/Shanghai:20261217T160000
+DTEND;TZID=Asia/Shanghai:20261231T225900
+URL:https://actff1.web.sdo.com/project/20261208Starlight_Celebration/dwzv
+ q176l1ta/index.html
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20230722T113300Z
 SUMMARY:C-服务器更换维护（除豆豆柴外的其他大区）
 DESCRIPTION:公告地址：\nhttps://ff.web.sdo.com/web8/index.html#/newstab/newsco
