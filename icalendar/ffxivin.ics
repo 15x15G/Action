@@ -58,6 +58,24 @@ SUMMARY:J-东京FanFest 门票抽选报名期间
 UID:01B66164-65BA-44CA-BFFD-5CC592CE4D49
 END:VEVENT
 BEGIN:VEVENT
+DTSTAMP:20261225T095548Z
+SUMMARY:J-「第95回 FFXIV PLL」
+DESCRIPTION:放送内容：\n8.0版本 战斗职业系统 最新情报\n\n放送时间（日本时间）：\nDay1：2027年1月8日（周五）19
+ :00～\nDay2：2027年1月9日（周六）18:00～\n\n观看途径：\nYoutube（Day1）-\nhttps://www.you
+ tube.com/live/dDSmHpeQPVA\nYoutube（Day2）-\nhttps://www.youtube.com/live/
+ 9dQE7VvZB2A\n\nNiconico（Day1）-\nhttps://live.nicovideo.jp/watch/lv352031
+ 524\nNiconico（Day2）-\nhttps://live.nicovideo.jp/watch/lv352031531\n\nTwi
+ tch-\nhttps://www.twitch.tv/finalfantasyxiv
+TZID:Asia/Tokyo
+SEQUENCE:0
+UID:01e46c66-8bd8-48d6-99d5-f5b9bbacfc1b
+CREATED:20261225T095548Z
+DTSTART;TZID=Asia/Tokyo:20270108T190000
+DTEND;TZID=Asia/Tokyo:20270109T180000
+URL:https://jp.finalfantasyxiv.com/lodestone/topics/detail/1a9b7dcb1f1855
+ f5aec7e4407b97688130be09eb
+END:VEVENT
+BEGIN:VEVENT
 DTSTAMP:20221118T085029Z
 SUMMARY:J-「莫古莫古★大收集 ～炎狱的传承～」
 DESCRIPTION:对象迷宫概述：\n部分整数主线本（血战苍穹魔科学研究所、坚牢铁壁巴埃萨长城、鏖战红莲阿拉米格、国境战线基姆利特暗区、末日暗
@@ -1323,6 +1341,20 @@ UID:6742B6F2-62F7-48B6-A25B-DA5FAB648DA9
 CREATED:20210422T092518Z
 DTSTART;TZID=Asia/Tokyo:20210516T183000
 DTEND;TZID=Asia/Tokyo:20210516T195000
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T095019Z
+SUMMARY:J-降神节「新たな季節によい夢を」
+DESCRIPTION:活动奖励：\n宠物-「ユメマワシ」\n\n活动页面：\nhttps://jp.finalfantasyxiv.com/lo
+ destone/special/2027/Heavensturn/4rj8dnb7sb
+TZID:Asia/Tokyo
+SEQUENCE:0
+UID:67f01168-68ed-4ae6-a73a-d48d2d36711d
+CREATED:20261225T095019Z
+DTSTART;TZID=Asia/Tokyo:20270101T000000
+DTEND;TZID=Asia/Tokyo:20270118T235900
+URL:https://jp.finalfantasyxiv.com/lodestone/special/2027/Heavensturn/4rj
+ 8dnb7sb
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20260807T083013Z
